@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# ローカル専用のプレビュー起動設定
+.claude/
+
+# ★著作物のPDFは絶対にこの公開リポジトリに入れない
+master_pdfs/
+*.pdf
+
+# ★秘密情報（トークン）は絶対にコミットしない
+.streamlit/secrets.toml
+
+# テスト成果物
+choreo_*.pdf
